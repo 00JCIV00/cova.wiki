@@ -1,5 +1,4 @@
-# Install
-## Package Manager
+# Package Manager
 1. Find the latest `v#.#.#` commit [here](https://github.com/00JCIV00/cova/commits/main).
 2. Copy the full SHA for the commit.
 3. Add the dependency to `build.zig.zon`:
@@ -23,7 +22,7 @@ const exe = b.addExecutable(.{
 exe.root_module.addImport("cova", cova_mod);
 ```
 
-## Package Manager - Alternative
+# Package Manager - Alternative
 Note, this method makes Cova easier to update by simply re-running `zig fetch --save https://github.com/00JCIV00/cova/archive/[BRANCH].tar.gz`. However, it can lead to non-reproducible builds because the url will always point to the newest commit of the provided branch. Details can be found in [this discussion](https://ziggit.dev/t/feature-or-bug-w-zig-fetch-save/2565).
 1. Choose a branch to stay in sync with. 
 - `main` is the latest stable branch.
@@ -35,7 +34,7 @@ Note, this method makes Cova easier to update by simply re-running `zig fetch --
 3. Continue from Step 4 above.
 
 
-## Build the Basic-App Demo from source
+# Build the Basic-App Demo from source
 1. Use Zig v0.12 for your system. Available [here](https://ziglang.org/download/).
 2. Run the following in whichever directory you'd like to install to:
 ```
