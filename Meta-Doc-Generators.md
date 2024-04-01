@@ -22,7 +22,7 @@ As with the rest of the library, Cova makes this easy. You can use a short, sing
 ### [Help Docs](https://github.com/00JCIV00/cova/wiki/Help-Docs)
 Check out the configurations for generating Manpages and Markdown files from your Arguments.
 
-### [Tab Completion Scripts](https://github.com/00JCIV00/cova/wiki/Tab-Completion)
+### [Tab Completion Scripts](https://github.com/00JCIV00/cova/wiki/Tab-Completion-Scripts)
 Take a look at the customizations for generating Tab Completion Scripts for Bash, Zsh, and Powershell!
 
 ### [Argument Templates](https://github.com/00JCIV00/cova/wiki/Argument-Templates)
