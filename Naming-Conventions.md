@@ -17,7 +17,7 @@ While Zig doesn't officially have methods, it does have 'Member Functions'. Thes
 Some fields are shared between both the Argument Type Config Structs and their Instances. These fields all share the purpose of overwriting some default property with varying levels of precedence as denoted by their prefixes:
 1. No Prefix: These will always be found directly on the Argument they apply to and have the highest precedence. They apply only to that Argument.
 2. `child_type_`: These are only found within Value Config Structs and have the 2nd highest precedence. They apply to any Values with the corresponding Child Type.
-3. `global_`: These will always be found within a Config Struct and have lowest precedence. They apply to all Arguments of the configured Type.
+3. `global_`: These will always be found within a Config Struct and have lowest precedence. They apply to all Arguments of the configured Argument Type.
 
 # Title Case
 Types and certain Key Concepts will be shown in Title Case for distinction. For Types, this includes their descriptions, such as 'Command Type', and their Type Names like in 'CommandT'.
