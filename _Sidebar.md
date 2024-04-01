@@ -13,7 +13,7 @@
     - [Usage & Help Messages](https://github.com/00JCIV00/cova/wiki/usage_help)
     - [Argument Groups](https://github.com/00JCIV00/cova/wiki/arg_groups)
     - [Aliases](https://github.com/00JCIV00/cova/wiki/aliases)
-- Document Generators
+- Meta Doc Generators
     - [Help Docs](https://github.com/00JCIV00/cova/wiki/help_docs)
     - [Tab Completion Scripts](https://github.com/00JCIV00/cova/wiki/tab_completion)
     - [Argument Templates](https://github.com/00JCIV00/cova/wiki/arg_templates)
