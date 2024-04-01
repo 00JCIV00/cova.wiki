@@ -15,5 +15,5 @@
     - [Aliases](https://github.com/00JCIV00/cova/wiki/Aliases)
 - [Meta Doc Generators](https://github.com/00JCIV00/cova/wiki/Meta-Doc-Generators)
     - [Help Docs](https://github.com/00JCIV00/cova/wiki/Help-Docs)
-    - [Tab Completion Scripts](https://github.com/00JCIV00/cova/wiki/Tab-Completion)
+    - [Tab Completion Scripts](https://github.com/00JCIV00/cova/wiki/Tab-Completion-Scripts)
     - [Argument Templates](https://github.com/00JCIV00/cova/wiki/Argument-Templates)
