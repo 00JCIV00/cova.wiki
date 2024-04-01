@@ -1,19 +1,19 @@
 - [Home](https://github.com/00JCIV00/cova/wiki)
-- Getting Started
+- [Getting Started](https://github.com/00JCIV00/cova/wiki/Getting-Started)
     - [Install](https://github.com/00JCIV00/cova/wiki/Install)
     - [Quick Setup](https://github.com/00JCIV00/cova/wiki/Quick-Setup)
     - [Naming Conventions](https://github.com/00JCIV00/cova/wiki/Naming-Conventions)
-- Argument Types
+- [Argument Types](https://github.com/00JCIV00/cova/wiki/Argument-Types)
     - [Command](https://github.com/00JCIV00/cova/wiki/Command)
     - [Option](https://github.com/00JCIV00/cova/wiki/Option)
     - [Value](https://github.com/00JCIV00/cova/wiki/Value)
-- Parsing & Analysis
+- [Parsing & Analysis](https://github.com/00JCIV00/cova/wiki/Parsing-&-Analysis)
     - [Parsing](https://github.com/00JCIV00/cova/wiki/Parsing)
     - [Analysis](https://github.com/00JCIV00/cova/wiki/Analysis)
     - [Usage & Help Messages](https://github.com/00JCIV00/cova/wiki/Usage-&-Help-Messages)
     - [Argument Groups](https://github.com/00JCIV00/cova/wiki/Argument-Groups)
     - [Aliases](https://github.com/00JCIV00/cova/wiki/Aliases)
-- Meta Doc Generators
+- [Meta Doc Generators](https://github.com/00JCIV00/cova/wiki/Meta-Doc-Generators)
     - [Help Docs](https://github.com/00JCIV00/cova/wiki/Help-Docs)
     - [Tab Completion Scripts](https://github.com/00JCIV00/cova/wiki/Tab-Completion)
     - [Argument Templates](https://github.com/00JCIV00/cova/wiki/Argument-Templates)
