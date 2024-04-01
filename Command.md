@@ -42,6 +42,6 @@ pub fn main() !void {
     defer main_cmd.deinit();
 
     cova.parseArgs(..., main_cmd, ...);
-    utils.displayCmdInfo(CustomCommand, main_cmd, alloc, stdout);
+    utils.displayCmdInfo(CommandT, main_cmd, alloc, stdout);
 }
 ```
