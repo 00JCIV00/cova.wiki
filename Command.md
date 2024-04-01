@@ -41,7 +41,7 @@ pub fn main() !void {
     const main_cmd = try setup_cmd.init(alloc);
     defer main_cmd.deinit();
 
-    cova.parseArgs(..., &main_cmd, ...);
-    utils.displayCmdInfo(CustomCommand, &main_cmd, alloc, stdout);
+    cova.parseArgs(..., main_cmd, ...);
+    utils.displayCmdInfo(CustomCommand, main_cmd, alloc, stdout);
 }
 ```
