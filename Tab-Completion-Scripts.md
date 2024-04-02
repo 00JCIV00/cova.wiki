@@ -13,7 +13,7 @@ Tab Completion Scripts are configured with the `cova.generate.TabCompletionConfi
 _Note the following instructions are included (nearly verbatim) in each Tab Completion Script of the corresponding shell by default. This behavior can be toggled with `cova.generate.TabCompletionConfig.add_install_instructions`._
 
 ## Bash
-Bash Completion Installation Instructions for your project
+Bash Completion Installation Instructions for your project:
 1. Place this script in a directory like `/etc/bash_completion.d/` (Linux) or `/usr/local/etc/bash_completion.d/` (Mac, if using Homebrew and bash-completion)
 
 2. Ensure the script has executable permissions:
@@ -32,8 +32,8 @@ Bash Completion Installation Instructions for your project
      ```
 
 ## Zsh
-Zsh Completion Installation Instructions for project
-1. Place this script in a directory specified in your $fpath, such as `~/.zsh/completion/`
+Zsh Completion Installation Instructions for project:
+1. Place this script in a directory specified in your `$fpath`, such as `~/.zsh/completion/`
 
 2. Ensure the script has executable permissions:
     - ```zsh
@@ -56,7 +56,7 @@ Zsh Completion Installation Instructions for project
       ```
 
 ## Powershell
-PowerShell Completion Installation Instructions for project
+PowerShell Completion Installation Instructions for project:
 1. Load the completion script into your current PowerShell session:
     - ```powershell 
       . .\project-name-completion.ps1
