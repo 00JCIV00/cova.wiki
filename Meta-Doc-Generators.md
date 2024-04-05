@@ -1,4 +1,4 @@
-Meta Doc Generators take advantage of Zig's amazing build system to generate Help Documentation, Tab Completion Scripts, and Argument Templates during "Build Time".
+Meta Doc Generators take advantage of Zig's amazing build system to generate Help Documentation, Tab Completion Scripts, and Argument Templates during "build-time."
 
 As with the rest of the library, Cova makes this easy. You can use a short, single build step to create all of your Meta Docs as seen below, or follow through to the links to learn about the various configuration options.
 
