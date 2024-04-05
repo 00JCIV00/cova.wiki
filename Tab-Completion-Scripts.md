@@ -10,7 +10,7 @@ Tab Completion Scripts are configured with the `cova.generate.TabCompletionConfi
 - Cova Message & Installation Instruction Toggles
 
 # Installation & Usage
-_Note the following instructions are included (nearly verbatim) in each Tab Completion Script of the corresponding shell by default. This behavior can be toggled with `cova.generate.TabCompletionConfig.add_install_instructions`._
+_Note, the following instructions are included (nearly verbatim) in each Tab Completion Script of the corresponding shell by default. This behavior can be toggled with `cova.generate.TabCompletionConfig.add_install_instructions`._
 
 ## Bash
 Bash Completion Installation Instructions for your project:
