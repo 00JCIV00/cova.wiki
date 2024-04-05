@@ -32,7 +32,7 @@ Bash Completion Installation Instructions for your project:
      ```
 
 ## Zsh
-Zsh Completion Installation Instructions for project:
+Zsh Completion Installation Instructions for your project:
 1. Place this script in a directory specified in your `$fpath`, such as `~/.zsh/completion/`
 
 2. Ensure the script has executable permissions:
@@ -56,7 +56,7 @@ Zsh Completion Installation Instructions for project:
       ```
 
 ## Powershell
-PowerShell Completion Installation Instructions for project:
+PowerShell Completion Installation Instructions for your project:
 1. Load the completion script into your current PowerShell session:
     - ```powershell 
       . .\project-name-completion.ps1
