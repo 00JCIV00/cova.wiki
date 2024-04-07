@@ -1,6 +1,8 @@
 Manpages and Markdown files give your users easy-to-read references for your project's CLI inputs. 
 
-### [Examples](https://github.com/00JCIV00/cova/tree/main/examples/meta/help_docs/)
+# Examples
+- [Cova Demo Examples](https://github.com/00JCIV00/cova/tree/main/examples/cova_demo_meta/help_docs/)
+- [Basic App Examples](https://github.com/00JCIV00/cova/tree/main/examples/basic_app_meta/help_docs/)
 
 # Configuration
 Help Docs are configured with the `cova.generate.HelpDocsConfig` struct which can be set up directly in the Meta Doc Config using the `cova.generate.MetaDocConfig.help_docs_config` field. Within the Config, there are self-explanatory fields for configuring the following categories:
