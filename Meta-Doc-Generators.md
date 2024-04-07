@@ -3,20 +3,25 @@ Meta Doc Generators take advantage of Zig's amazing build system to generate Hel
 As with the rest of the library, Cova makes this easy. You can use a short, single build step to create all of your Meta Docs as seen below, or follow through to the links to learn about the various configuration options.
 
 ```zig
+// Within 'build.zig'
+pub fn build(b: *std.Build) void {
+    // Set up your build variables as normal.
+
     const cova_dep = b.dependency("cova", .{ .target = target, .optimize = optimize });
     const cova_mod = cova_dep.module("cova");
 
     // Set up your exe step as you normally would.
 
-    const cova_gen = @import("cova").addCovaDocGenStep(b, cova_dep, &exe.root_module, .{
+    const cova_gen = @import("cova").addCovaDocGenStep(b, cova_dep, exe, .{
         .kinds = &.{ .all },
         .version = "0.10.0",
-        .ver_date = "30 Mar 2024",
+        .ver_date = "06 APR 2024",
         .author = "00JCIV00",
         .copyright = "MIT License",
     });
     const meta_doc_gen = b.step("gen-meta", "Generate Meta Docs using Cova");
     meta_doc_gen.dependOn(&cova_gen.step);
+}
 ```
 
 ### [Help Docs](https://github.com/00JCIV00/cova/wiki/Help-Docs)
