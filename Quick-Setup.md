@@ -1,4 +1,5 @@
-This is a minimum working demo of Cova integrated into a project.
+Be sure to [install Cova](https://github.com/00JCIV00/cova/wiki/Install) to your project first. Then follow this minimum working demo of Cova 
+to integrate it into your project.
 
 # Example
 ```zig
