@@ -1,6 +1,8 @@
 Tab Completion Scripts can be generated for Bash, Zsh, and Powershell. These scripts allow users to press `Tab` to complete the next Command or Option available for your project based on the current input.
 
-### [Examples](https://github.com/00JCIV00/cova/tree/main/examples/meta/tab_completions/)
+# Examples
+- [Cova Demo Examples](https://github.com/00JCIV00/cova/tree/main/examples/cova_demo_meta/tab_completions/)
+- [Basic App Examples](https://github.com/00JCIV00/cova/tree/main/examples/basic_app_meta/tab_completions/)
 
 # Configuration
 Tab Completion Scripts are configured with the `cova.generate.TabCompletionConfig` struct which can be set up directly in the Meta Doc Config using the `cova.generate.MetaDocConfig.tab_complete_config` field. Within the Config, there are self-explanatory fields for configuring the following categories:
