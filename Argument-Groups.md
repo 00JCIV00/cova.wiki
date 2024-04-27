@@ -116,4 +116,4 @@ pub const setup_cmd: CommandT = .{
 ```
 
 # Analysis
-They can also be used to Get, Check, or Match the Values and Options of a Command. For Options, an Option Group can be passed to `cova.Command.Custom.getOpts()`, `cova.Command.Custom.checkOpt()`, or `cova.Command.Custom.matchOpt()`. For Values, a Value Group can be passed to `cova.Command.Custom.getVals()`.
+They can also be used to Get, Check, or Match the Values and Options of a Command. For all Arguments, `cova.Command.Custom.checkArgGroup()` can be used to check if any Argument from a specified Argument Group was used. For Options, an Option Group can be passed to `cova.Command.Custom.getOpts()`, `cova.Command.Custom.checkOpt()`, or `cova.Command.Custom.matchOpt()`. For Values, a Value Group can be passed to `cova.Command.Custom.getVals()`.
