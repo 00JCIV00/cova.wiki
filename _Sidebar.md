@@ -3,6 +3,7 @@
     - [Install](https://github.com/00JCIV00/cova/wiki/Install)
     - [Quick Setup](https://github.com/00JCIV00/cova/wiki/Quick-Setup)
     - [Naming Conventions](https://github.com/00JCIV00/cova/wiki/Naming-Conventions)
+    - [Feature List](https://github.com/00JCIV00/cova/wiki/Feature-List)
 - [Argument Types](https://github.com/00JCIV00/cova/wiki/Argument-Types)
     - [Command](https://github.com/00JCIV00/cova/wiki/Command)
     - [Option](https://github.com/00JCIV00/cova/wiki/Option)
