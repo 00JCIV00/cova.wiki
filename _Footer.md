@@ -1,1 +1,1 @@
-Looking for the API Documentation? Click [here](https://00jciv00.github.io/cova/)!
+Looking for Cova's API Documentation? Click [here](https://00jciv00.github.io/cova/)!
