@@ -8,7 +8,7 @@ zig fetch --save "https://github.com/00JCIV00/cova/archive/<GIT COMMIT SHA FROM 
 4. Add the dependency and module to `build.zig`:
 ```zig
 // Cova Dependency
-const cova_dep = b.dependency("cova", .{ .target = target });
+const cova_dep = b.dependency("cova", .{ .target = target, .optimize = optimize });
 // Cova Module
 const cova_mod = cova_dep.module("cova");
 // Executable
